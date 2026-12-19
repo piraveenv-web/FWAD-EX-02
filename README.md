@@ -3,7 +3,7 @@ AIM
 
 To develop a Django Application to store and retrieve data from a Course Registration Database using ORM.
 
-DESIGN STEPS
+DESIGN STEPs
 
 STEP 1:
 Clone the problem from GitHub
